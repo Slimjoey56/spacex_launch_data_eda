@@ -1,5 +1,11 @@
 # SpaceX Launch Data: Exploratory Analysis and Feature Engineering
 
+> **This repository has moved.** It is now stage `05-eda-visualisation` of the combined project, with its full commit history:
+> **[spacex-falcon9-landing-prediction/05-eda-visualisation](https://github.com/Slimjoey56/spacex-falcon9-landing-prediction/tree/main/05-eda-visualisation)**
+>
+> This copy is archived and will not be updated.
+
+
 **Visual exploration of how flight number, payload, orbit and launch site relate to landing success, followed by feature engineering for the model.**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
